@@ -5,7 +5,7 @@ import requests
 # mockapi.io project (resource name: Album).
 # It should look like: https://<your-id>.mockapi.io/Album
 # ------------------------------------------------------------------
-API_ENDPOINT = "https://6b0ac3dcad1cde8121142f15.mockapi.io/"
+API_ENDPOINT = "https://6b0ac3dcad1cde8121142f15.mockapi.io/Album"
 
 
 # ==================================================================
